@@ -1,0 +1,26 @@
+# Compiled binaries
+MiniGames
+MiniGames.exe
+*.o
+*.obj
+*.out
+
+# Build directories
+build/
+cmake-build-*/
+.cmake/
+
+# IDE files
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
